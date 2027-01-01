@@ -1,0 +1,4 @@
+[submodule "webplant"]
+	path = webplant
+	url = https://github.com/ghost00051/WebPlant.git
+	branch = Development
